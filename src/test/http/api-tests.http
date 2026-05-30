@@ -1,0 +1,8 @@
+### Получить доступные слоты
+GET http://localhost:8080/api/timeslots/available?roomId=1&date=2025-06-15
+Content-Type: application/json
+
+### Получить все бронирования (админ)
+GET http://localhost:8080/api/admin/bookings
+Authorization: Basic admin@coworking.com admin123
+Content-Type: application/json
